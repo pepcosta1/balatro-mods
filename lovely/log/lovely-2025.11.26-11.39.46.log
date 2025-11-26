@@ -350,3 +350,22 @@ INFO - [G] 2025-11-26 11:47:08 :: TRACE :: MULTIPLAYER :: Client sent message: a
 INFO - [G] 2025-11-26 11:47:15 :: TRACE :: MULTIPLAYER :: Client sent message: action:moneyMoved,amount:9
 INFO - [G] 2025-11-26 11:47:30 :: TRACE :: MULTIPLAYER :: Client sent message: action:boughtCardFromShop,card:cry-Instability,cost:3
 INFO - [G] 2025-11-26 11:47:30 :: TRACE :: MULTIPLAYER :: Client sent message: action:moneyMoved,amount:-3
+INFO - [♥] Applied 0 patches to '=[SMODS _ "smods-https-thread.lua"]'
+INFO - [G] 2025-11-26 11:48:08 :: DEBUG :: SMODS.https(9) :: Using https module backend
+INFO - [G] LONG DT @ 503: 0.055581556736141
+INFO - [G] LONG DT @ 503: 0.092886305388911
+INFO - [G] LONG DT @ 503: 0.085102444311129
+INFO - [G] LONG DT @ 503: 0.074501115448899
+INFO - [G] LONG DT @ 503: 0.064955412359122
+INFO - [G] LONG DT @ 503: 0.0590176098873
+INFO - [G] LONG DT @ 503: 0.052465567909844
+INFO - [G] LONG DT @ 505: 0.057200162228798
+INFO - [G] LONG DT @ 507: 0.050602954900686
+INFO - [G] LONG DT @ 509: 0.072815119161568
+INFO - [G] LONG DT @ 509: 0.063088515329247
+INFO - [G] LONG DT @ 509: 0.058888752263401
+INFO - [G] LONG DT @ 509: 0.051926081810724
+INFO - [♥] Applied 0 patches to '=[SMODS _ "smods-https-thread.lua"]'
+INFO - [G] 2025-11-26 11:49:08 :: DEBUG :: SMODS.https(10) :: Using https module backend
+INFO - [♥] Applied 0 patches to '=[SMODS _ "smods-https-thread.lua"]'
+INFO - [G] 2025-11-26 11:50:09 :: DEBUG :: SMODS.https(11) :: Using https module backend
