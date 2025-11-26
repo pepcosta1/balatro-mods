@@ -1,0 +1,51 @@
+INFO - [♥] Lovely 0.8.0
+INFO - [♥] Game directory is at "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Balatro"
+INFO - [♥] Writing logs to "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\log"
+INFO - [♥] Using mod directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods"
+INFO - [♥] Cleaning up dumps directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\dump"
+INFO - [♥] Initialization complete in 8ms
+WARN - [♥] Pattern 'G.FUNCS.evaluate_play()' on target 'game.lua' for pattern patch from MoreFluff\lovely\onesliptoolate.toml resulted in no matches
+INFO - [♥] Applied 12 patches to 'game.lua'
+INFO - [♥] Applied 1 patch to 'functions/UI_definitions.lua'
+WARN - [♥] Pattern '-- TARGET: effects before deck final_scoring_step' on target 'functions/state_events.lua' for pattern patch from MoreFluff\lovely\clutch_tag.toml resulted in no matches
+WARN - [♥] Pattern 'if G.GAME.round_resets.ante >= G.GAME.win_ante and G.GAME.blind_on_deck == \'Boss\' then\n  game_won = true\n  G.GAME.won = true\nend' on target 'functions/state_events.lua' for pattern patch from MoreFluff\lovely\superboss.toml resulted in no matches
+INFO - [♥] Applied 7 patches to 'functions/state_events.lua'
+INFO - [♥] Applied 5 patches to 'functions/common_events.lua'
+INFO - [♥] Applied 5 patches to 'functions/button_callbacks.lua'
+WARN - [♥] Pattern '    if context.discard and context.other_card == self then\n        if self.seal == \'Purple\' and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then\n            G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1\n            G.E_MANAGER:add_event(Event({\n                trigger = \'before\',\n                delay = 0.0,\n                func = (function()\n                        local card = create_card(\'Tarot\',G.consumeables, nil, nil, nil, nil, nil, \'8ba\')\n                        card:add_to_deck()\n                        G.consumeables:emplace(card)\n                        G.GAME.consumeable_buffer = 0\n                    return true\n                end)}))\n            card_eval_status_text(self, \'extra\', nil, nil, nil, {message = localize(\'k_plus_tarot\'), colour = G.C.PURPLE})\n            return nil, true\n        end\n    end' on target 'card.lua' for pattern patch from MoreFluff\lovely\retrigger_seal_ctx.toml resulted in no matches
+INFO - [♥] Applied 2 patches to 'card.lua'
+INFO - [♥] Applied 1 patch to 'cardarea.lua'
+INFO - [♥] Applied 1 patch to 'blind.lua'
+INFO - [G] LONG DT @ 424: 0.084143264935338
+INFO - [G] LONG DT @ 424: 0.075626771948273
+INFO - [G] LONG DT @ 424: 0.063997157558624
+INFO - [G] LONG DT @ 424: 0.054831466046897
+INFO - [G] LONG DT @ 424: 0.051660912837512
+INFO - [G] LONG DT @ 426: 0.1
+INFO - [G] LONG DT @ 426: 0.086299739999997
+INFO - [G] LONG DT @ 426: 0.071991592000003
+INFO - [G] LONG DT @ 426: 0.060740253599999
+INFO - [G] LONG DT @ 426: 0.054764662879993
+INFO - [G] LONG DT @ 429: 0.1
+INFO - [G] LONG DT @ 429: 0.082712960000008
+INFO - [G] LONG DT @ 429: 0.072274128000003
+INFO - [G] LONG DT @ 429: 0.061363302400013
+INFO - [G] LONG DT @ 429: 0.053270081920018
+INFO - [G] LONG DT @ 468: 0.1
+INFO - [G] LONG DT @ 468: 0.1
+INFO - [G] LONG DT @ 468: 0.085504780000001
+INFO - [G] LONG DT @ 468: 0.073598463999992
+INFO - [G] LONG DT @ 469: 0.064448131199975
+INFO - [G] LONG DT @ 469: 0.054935584959998
+INFO - [G] LONG DT @ 469: 0.07072497229952
+INFO - [G] LONG DT @ 469: 0.068041877839611
+INFO - [G] LONG DT @ 469: 0.065815922271707
+INFO - [G] LONG DT @ 469: 0.058835377817362
+INFO - [G] LONG DT @ 469: 0.055267902253879
+INFO - [G] LONG DT @ 469: 0.050905281803118
+INFO - [G] LONG DT @ 469: 0.066709200353966
+INFO - [G] LONG DT @ 469: 0.07787244028319
+INFO - [G] LONG DT @ 469: 0.080648592226569
+INFO - [G] LONG DT @ 469: 0.068419993781256
+INFO - [G] LONG DT @ 469: 0.058178535024974
+INFO - [G] LONG DT @ 470: 0.050265068020004

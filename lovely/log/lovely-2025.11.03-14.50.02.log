@@ -1,0 +1,222 @@
+INFO - [♥] Lovely 0.8.0
+INFO - [♥] Game directory is at "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Balatro"
+INFO - [♥] Writing logs to "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\log"
+INFO - [♥] Using mod directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods"
+WARN - [♥] Unknown key `patches.52.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Pokermon\\lovely.toml", ignoring it
+WARN - [♥] Unknown key `patches.0.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+WARN - [♥] Unknown key `patches.7.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+INFO - [♥] Cleaning up dumps directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\dump"
+INFO - [♥] Initialization complete in 772ms
+INFO - [♥] Applied 9 patches to 'main.lua'
+INFO - [♥] Applied 8 patches to 'engine/controller.lua'
+INFO - [♥] Applied 15 patches to 'back.lua'
+INFO - [♥] Applied 9 patches to 'tag.lua'
+INFO - [♥] Applied 1 patch to 'engine/node.lua'
+INFO - [♥] Applied 2 patches to 'engine/moveable.lua'
+INFO - [♥] Applied 2 patches to 'engine/sprite.lua'
+INFO - [♥] Applied 2 patches to 'engine/animatedsprite.lua'
+WARN - [♥] Pattern 'elseif part.control.X then' on target 'functions/misc_functions.lua' for pattern patch from Pokermon\lovely.toml resulted in no matches
+INFO - [♥] Applied 83 patches to 'functions/misc_functions.lua'
+INFO - [♥] Applied 54 patches to 'game.lua'
+INFO - [♥] Applied 1 patch to 'globals.lua'
+INFO - [♥] Applied 7 patches to 'engine/ui.lua'
+INFO - [♥] Applied 107 patches to 'functions/UI_definitions.lua'
+WARN - [♥] Pattern 'if next(find_joker(\'Splash\')) then' on target 'functions/state_events.lua' for pattern patch from Pokermon\lovely.toml resulted in no matches
+WARN - [♥] Regex 'if eval.saved then\n  game_over = false\nend' on target 'functions/state_events.lua' for regex patch from Pokermon\lovely.toml resulted in no matches
+INFO - [♥] Applied 59 patches to 'functions/state_events.lua'
+INFO - [♥] Applied 131 patches to 'functions/common_events.lua'
+INFO - [♥] Applied 57 patches to 'functions/button_callbacks.lua'
+WARN - [♥] Regex 'localize\\(\'k_upgrade_ex\'\\)\\}\\); return true\n[ \\t]*end\\}\\)\\)\n[ \\t]*end\n(?<indent>[ \\t]*)return' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*G\\.C\\.MULT\\}\\)\n[ \\t]*return true\n[ \\t]*end\\)\\}\\)\\)\n(?<indent>[ \\t]*)end' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*func = function\\(\\) card_eval_status_text\\(self, \'extra\', nil, nil, nil, \\{message = localize\\{type = \'variable\', key = \'a_xmult\', vars = \\{self\\.ability\\.caino_xmult\\}\\}\\}\\); return true\n(?<indent>[ \\t]*)end\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex 'glass_cards\\}\\}\\}\\)\n[ \\t]*return true\n[ \\t]*end\n(?<indent>[ \\t]*)\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+INFO - [♥] Applied 232 patches to 'card.lua'
+INFO - [♥] Applied 23 patches to 'cardarea.lua'
+INFO - [♥] Applied 40 patches to 'blind.lua'
+INFO - [♥] Applied 10 patches to 'card_character.lua'
+INFO - [♥] Applied 15 patches to 'engine/text.lua'
+INFO - [♥] Applied 1 patch to '=[SMODS _ "src/utils.lua"]'
+INFO - [♥] Applied 1 patch to '=[SMODS _ "src/game_object.lua"]'
+INFO - [G] Failed to connect to the debug server
+INFO - [G] 2025-11-03 14:50:09 :: DEBUG :: DebugConsole :: Steamodded Debug Socket started !
+INFO - [G] 2025-11-03 14:50:09 :: INFO  :: SMODS :: Steamodded v1.0.0~BETA-1016c
+INFO - [♥] Applied 9 patches to 'engine/sound_manager.lua'
+INFO - [♥] Applied 1 patch to 'engine/save_manager.lua'
+INFO - [♥] Applied 1 patch to '=[SMODS _ "src/card_draw.lua"]'
+INFO - [G] 2025-11-03 14:50:12 :: INFO  :: Loader :: Valid JSON file found
+INFO - [G] 2025-11-03 14:50:12 :: INFO  :: Loader :: Valid JSON file found
+INFO - [♥] Applied 4 patches to '=[SMODS Pokermon "functions/pokefunctions.lua"]'
+INFO - [♥] Applied 5 patches to '=[SMODS Pokermon "functions/energyfunctions.lua"]'
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_j_poke_unown_swarm
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_j_poke_unown_swarm_shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_j_poke_unown_swarm_soul
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_j_poke_unown_swarm_shiny_soul
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen01
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen01Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen01
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen01Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen02
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen02Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen02
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen02Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen03
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen03Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen03
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen03Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen04
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen04Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen04
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen04Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen05
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen05Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen05
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen05Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen06
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen06Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen06
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen06Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen07
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen07Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen07
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen07Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen08
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen08Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen08
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen08Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen09
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicGen09Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen09
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAGen09Shiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicNatdex
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicNatdexShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesANatdex
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesANatdexShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicOthers
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersBasicOthersShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesBNatdex
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesBNatdexShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasBoosterpacksBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasBoosterpacksSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasBossblinds
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasConsumablesBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasConsumablesBirdEnergy
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasConsumablesSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasDecksBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasDecksSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasEnhancementsBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasEnhancementsSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersVanillaShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasStickersBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasStickersSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasTags
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasVouchersBasic
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasVouchersSeriesA
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAVoltorb
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAVoltorbShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAElectrode
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_AtlasJokersSeriesAElectrodeShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_placeholder_item
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_placeholder_deck
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_placeholder_sleeve
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_placeholder_joker
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_placeholder_jokerShiny
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_unergy
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_unitem
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_smeargle_logo
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Atlas :: Detected duplicate register call on object poke_logo
+INFO - [G] 2025-11-03 14:50:12 :: WARN  :: Sound :: Detected duplicate register call on object poke_e_shiny
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_01.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_02.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_03.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_04.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_05.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: AtlasJokersBasicNatdex
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_06.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_07.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_08.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_09.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_10.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_11.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_12.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_13.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_14.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_15.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_16.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_17.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_18.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_19.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_20.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_21.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_22.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_23.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_24.lua
+INFO - [G] 2025-11-03 14:50:12 :: DEBUG :: DefaultLogger :: The file is: pokejokers_25.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_26.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_27.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_28.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_29.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_30.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_31.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_32.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_33.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_34.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokejokers_35.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: zmissingno.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: zotherjokers.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: type1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: mart1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: mart2.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: mart3.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: martz.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: zberryjuice.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: zmachine.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: packs1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: seals1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: stickers.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: editions1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: enhancement1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokevouchers.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: pokebossblind.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: tags1.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: backs1.lua
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_modicon
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_backs
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_consumables
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_sleeves
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_stakes
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_stake_stickers
+INFO - [G] 2025-11-03 14:50:13 :: WARN  :: Atlas :: Detected duplicate register call on object sonfive_stickers
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: backs.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: timerball.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: functions.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: lilac_stake.lua
+INFO - [G] 2025-11-03 14:50:13 :: DEBUG :: DefaultLogger :: The file is: weakened_sticker.lua
+INFO - [G] 2025-11-03 14:50:13 :: INFO  :: TIMER :: [0000] Injected Fonts in 0.002 ms
+INFO - [G] 2025-11-03 14:50:13 :: INFO  :: TIMER :: [0000] Injected DynaTextEffects in 0.002 ms
+INFO - [G] 2025-11-03 14:50:13 :: INFO  :: TIMER :: [0000] Injected Language in 0.007 ms
+INFO - [G] 2025-11-03 14:50:13 :: INFO  :: TIMER :: [0000] Injected [INTERNAL] in 24.571 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0105] Injected Atlas in 15371.778 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0005] Injected Sound in 81.432 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0009] Injected Stake in 0.253 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0006] Injected Rarity in 0.034 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0006] Injected ObjectType in 0.085 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0599] Injected Center in 2.647 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0011] Injected Undiscovered Sprite in 0.040 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0003] Injected Blind in 0.020 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0006] Injected Seal in 0.152 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0004] Injected Suit in 0.072 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0013] Injected Rank in 0.081 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0036] Injected DeckSkin in 0.651 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0037] Injected JimboQuip in 0.099 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0012] Injected PokerHand in 0.051 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0031] Injected Challenge in 0.061 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0006] Injected Tag in 0.034 ms
+INFO - [G] 2025-11-03 14:50:28 :: INFO  :: TIMER :: [0017] Injected Sticker in 0.485 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0006] Injected Shader in 400.188 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0003] Injected Keybind in 0.051 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0000] Injected Achievement in 0.024 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0002] Injected nil in 0.120 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0002] Injected Scoring_Parameters in 0.144 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0003] Injected Scoring_Calculations in 0.016 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0023] Injected Draw Step in 0.059 ms
+INFO - [G] 2025-11-03 14:50:29 :: INFO  :: TIMER :: [0000] Injected [INTERNAL] in 36.703 ms

@@ -1,0 +1,146 @@
+INFO - [♥] Lovely 0.8.0
+INFO - [♥] Game directory is at "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Balatro"
+INFO - [♥] Writing logs to "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\log"
+INFO - [♥] Using mod directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods"
+INFO - [♥] Found .lovelyignore in 'Fortlatro', skipping it.
+INFO - [♥] Found .lovelyignore in 'Furlatro', skipping it.
+INFO - [♥] Found .lovelyignore in 'FusionJokers', skipping it.
+INFO - [♥] Found .lovelyignore in 'Pokermon', skipping it.
+INFO - [♥] Found .lovelyignore in 'PokermonPlus', skipping it.
+WARN - [♥] Unknown key `patches.1.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\blinds-info.toml", ignoring it
+WARN - [♥] Unknown key `patches.2.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.4.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.6.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.0.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+WARN - [♥] Unknown key `patches.7.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+INFO - [♥] Cleaning up dumps directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\dump"
+INFO - [♥] Initialization complete in 1631ms
+WARN - [♥] Pattern 'assert(load(nfs.read(Saturn.PATH .. \"/core/logic/hide_played.lua\")))()' on target 'main.lua' for pattern patch from Cartomancer\lovely\saturn-compat.toml resulted in no matches
+WARN - [♥] Pattern 'modded and {' on target 'main.lua' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded-0.9.8.toml resulted in no matches
+INFO - [♥] Applied 10 patches to 'main.lua'
+INFO - [♥] Applied 6 patches to 'engine/controller.lua'
+INFO - [♥] Applied 15 patches to 'back.lua'
+INFO - [♥] Applied 8 patches to 'tag.lua'
+INFO - [♥] Applied 1 patch to 'engine/node.lua'
+INFO - [♥] Applied 2 patches to 'engine/moveable.lua'
+INFO - [♥] Applied 2 patches to 'engine/sprite.lua'
+INFO - [♥] Applied 2 patches to 'engine/animatedsprite.lua'
+INFO - [♥] Applied 79 patches to 'functions/misc_functions.lua'
+INFO - [♥] Applied 50 patches to 'game.lua'
+INFO - [♥] Applied 1 patch to 'globals.lua'
+WARN - [♥] Pattern 'self.config.chosen = true' on target 'engine/ui.lua' for pattern patch from Cartomancer\lovely\vanilla-ui.toml resulted in no matches
+INFO - [♥] Applied 8 patches to 'engine/ui.lua'
+INFO - [♥] Applied 121 patches to 'functions/UI_definitions.lua'
+INFO - [♥] Applied 55 patches to 'functions/state_events.lua'
+INFO - [♥] Applied 123 patches to 'functions/common_events.lua'
+INFO - [♥] Applied 59 patches to 'functions/button_callbacks.lua'
+WARN - [♥] Regex 'localize\\(\'k_upgrade_ex\'\\)\\}\\); return true\n[ \\t]*end\\}\\)\\)\n[ \\t]*end\n(?<indent>[ \\t]*)return' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*G\\.C\\.MULT\\}\\)\n[ \\t]*return true\n[ \\t]*end\\)\\}\\)\\)\n(?<indent>[ \\t]*)end' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*func = function\\(\\) card_eval_status_text\\(self, \'extra\', nil, nil, nil, \\{message = localize\\{type = \'variable\', key = \'a_xmult\', vars = \\{self\\.ability\\.caino_xmult\\}\\}\\}\\); return true\n(?<indent>[ \\t]*)end\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex 'glass_cards\\}\\}\\}\\)\n[ \\t]*return true\n[ \\t]*end\n(?<indent>[ \\t]*)\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+INFO - [♥] Applied 219 patches to 'card.lua'
+INFO - [♥] Applied 28 patches to 'cardarea.lua'
+INFO - [♥] Applied 40 patches to 'blind.lua'
+INFO - [♥] Applied 10 patches to 'card_character.lua'
+INFO - [♥] Applied 15 patches to 'engine/text.lua'
+WARN - [♥] Pattern 'card_limit = #SUITS[suit_map[j]],' on target '=[SMODS _ "src/overrides.lua"]' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+WARN - [♥] Pattern 'card_limit = #SUITS[visible_suit[j]],' on target '=[SMODS _ "src/overrides.lua"]' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+WARN - [♥] Regex '\t\t\tfor i = 1\\, \\#SUITS\\[suit_map\\[j\\]\\] do\n\t\t\t\tif SUITS\\[suit_map\\[j\\]\\]\\[i\\] then\n\t\t\t\t\tlocal greyed\\, _scale = nil\\, 0\\.7\n\t\t\t\t\tif unplayed_only and not \\(\\(SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.area and SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.area == G\\.deck\\) or SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.ability\\.wheel_flipped\\) then\n\t\t\t\t\t\tgreyed = true\n\t\t\t\t\tend\n\t\t\t\t\tlocal copy = copy_card\\(SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\, nil\\, _scale[^\\)\\n]*\\)\n\t\t\t\t\tcopy\\.greyed = greyed\n\t\t\t\t\tcopy\\.T\\.x = view_deck\\.T\\.x \\+ view_deck\\.T\\.w \\/ 2\n\t\t\t\t\tcopy\\.T\\.y = view_deck\\.T\\.y\n\n\t\t\t\t\tcopy:hard_set_T\\(\\)\n\t\t\t\t\tview_deck:emplace\\(copy\\)\n\t\t\t\tend\n\t\t\tend' on target '=[SMODS _ "src/overrides.lua"]' for regex patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+INFO - [♥] Applied 5 patches to '=[SMODS _ "src/overrides.lua"]'
+INFO - [G] Failed to connect to the debug server
+INFO - [G] 2025-11-04 13:09:45 :: DEBUG :: DebugConsole :: Steamodded Debug Socket started !
+INFO - [G] 2025-11-04 13:09:45 :: INFO  :: SMODS :: Steamodded v1.0.0~BETA-1016c
+INFO - [♥] Applied 9 patches to 'engine/sound_manager.lua'
+INFO - [♥] Applied 1 patch to 'engine/save_manager.lua'
+INFO - [G] 2025-11-04 13:09:48 :: TRACE :: Loader :: Processing Mod file (Legacy header): mod.lua
+INFO - [G] 2025-11-04 13:09:48 :: TRACE :: Loader :: Saving Mod Info: cartomancer
+INFO - [G] 2025-11-04 13:09:48 :: TRACE :: Loader :: Processing Mod file (Legacy header): main.lua
+INFO - [G] 2025-11-04 13:09:49 :: TRACE :: Loader :: Saving Mod Info: Fortlatro
+INFO - [G] 2025-11-04 13:09:49 :: INFO  :: Loader :: Valid JSON file found
+INFO - [G] 2025-11-04 13:09:49 :: INFO  :: Loader :: Valid JSON file found
+INFO - [G] 2025-11-04 13:09:49 :: INFO  :: Loader :: Valid JSON file found
+INFO - [G] 2025-11-04 13:09:50 :: INFO  :: Loader :: Valid JSON file found
+INFO - [G] 2025-11-04 13:09:50 :: TRACE :: Loader :: Mod FusionJokers was unable to load: 
+INFO - [G] 2025-11-04 13:09:50 :: TRACE :: Loader :: Mod Fortlatro was unable to load: Missing Dependencies: 1: Talisman>=2.6
+
+
+INFO - [G] 2025-11-04 13:09:50 :: TRACE :: Loader :: Mod Furlatro was unable to load: 
+INFO - [G] 2025-11-04 13:09:50 :: TRACE :: Loader :: Mod Pokermon was unable to load: 
+INFO - [G] 2025-11-04 13:09:50 :: TRACE :: Loader :: Mod SonfivesPokermonPlus was unable to load: Missing Dependencies: 1: Pokermon (>=3.2.0-911a)
+
+
+INFO - [G] 2025-11-04 13:09:50 :: INFO  :: TIMER :: [0000] Injected Fonts in 0.002 ms
+INFO - [G] 2025-11-04 13:09:50 :: INFO  :: TIMER :: [0000] Injected DynaTextEffects in 0.001 ms
+INFO - [G] 2025-11-04 13:09:50 :: INFO  :: TIMER :: [0000] Injected Language in 0.003 ms
+INFO - [G] 2025-11-04 13:09:50 :: INFO  :: TIMER :: [0000] Injected [INTERNAL] in 28.472 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0002] Injected Atlas in 571.791 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0001] Injected Sound in 19.035 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0008] Injected Stake in 0.323 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0004] Injected Rarity in 0.090 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0004] Injected ObjectType in 0.048 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0050] Injected Center in 0.723 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0007] Injected Undiscovered Sprite in 0.025 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0002] Injected Blind in 0.109 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0004] Injected Seal in 0.557 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0004] Injected Suit in 0.103 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0013] Injected Rank in 0.213 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0028] Injected DeckSkin in 1.170 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0017] Injected JimboQuip in 0.360 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0012] Injected PokerHand in 0.114 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0020] Injected Challenge in 0.161 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0000] Injected Tag in 0.012 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0004] Injected Sticker in 0.136 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0000] Injected Shader in 0.018 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0002] Injected Keybind in 0.019 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0000] Injected Achievement in 0.034 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0002] Injected nil in 0.019 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0002] Injected Scoring_Parameters in 0.161 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0003] Injected Scoring_Calculations in 0.019 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0021] Injected Draw Step in 0.123 ms
+INFO - [G] 2025-11-04 13:09:51 :: INFO  :: TIMER :: [0000] Injected [INTERNAL] in 25.099 ms
+INFO - [G] LONG DT @ 1360: 0.081667703397292
+INFO - [G] LONG DT @ 1360: 0.072673962717833
+INFO - [G] LONG DT @ 1360: 0.067116790174262
+INFO - [G] LONG DT @ 1360: 0.058196812139416
+INFO - [G] LONG DT @ 1360: 0.065968029711509
+INFO - [G] LONG DT @ 1360: 0.060699963769249
+INFO - [G] LONG DT @ 1360: 0.052441071015389
+INFO - [G] LONG DT @ 1360: 0.055627896812309
+INFO - [G] LONG DT @ 1364: 0.1
+INFO - [G] LONG DT @ 1364: 0.1
+INFO - [G] LONG DT @ 1364: 0.085949619999956
+INFO - [G] LONG DT @ 1364: 0.072104695999955
+INFO - [G] LONG DT @ 1364: 0.063755696800002
+INFO - [G] LONG DT @ 1364: 0.055758357439982
+INFO - [G] LONG DT @ 1375: 0.1
+INFO - [G] LONG DT @ 1375: 0.090597280000002
+INFO - [G] LONG DT @ 1375: 0.097656984000063
+INFO - [G] LONG DT @ 1375: 0.1
+INFO - [G] LONG DT @ 1376: 0.086631339999967
+INFO - [G] LONG DT @ 1376: 0.077869691999989
+INFO - [G] LONG DT @ 1376: 0.1
+INFO - [G] LONG DT @ 1376: 0.094883340000051
+INFO - [G] LONG DT @ 1376: 0.084146171999986
+INFO - [G] LONG DT @ 1376: 0.070991457599993
+INFO - [G] LONG DT @ 1376: 0.061309746080012
+INFO - [G] LONG DT @ 1376: 0.067052916864008
+INFO - [G] LONG DT @ 1376: 0.057222593491241
+INFO - [G] LONG DT @ 1571: 0.081464062426002
+INFO - [G] LONG DT @ 1571: 0.1
+INFO - [G] LONG DT @ 1571: 0.084591379999965
+INFO - [G] LONG DT @ 1571: 0.1
+INFO - [G] LONG DT @ 1571: 0.083683079999973
+INFO - [G] LONG DT @ 1571: 0.078712784000039
+INFO - [G] LONG DT @ 1572: 0.093659667200001
+INFO - [G] LONG DT @ 1572: 0.082756153759988
+INFO - [G] LONG DT @ 1572: 0.070499363008003
+INFO - [G] LONG DT @ 1572: 0.061329130406448
+INFO - [G] LONG DT @ 1572: 0.05239892432512
+INFO - [G] LONG DT @ 1572: 0.051149579460106
+INFO - [G] LONG DT @ 1572: 0.05590684356811
+INFO - [G] LONG DT @ 1572: 0.055012254854421
+INFO - [G] LONG DT @ 1572: 0.060218803883609
+INFO - [G] LONG DT @ 1572: 0.051621923106843
+INFO - [G] LONG DT @ 1610: 0.071726242317159
+INFO - [G] LONG DT @ 1610: 0.065440433853761
+INFO - [G] LONG DT @ 1610: 0.05581650708303

@@ -1,0 +1,21 @@
+INFO - [♥] Lovely 0.8.0
+INFO - [♥] Game directory is at "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Balatro"
+INFO - [♥] Writing logs to "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\log"
+INFO - [♥] Using mod directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods"
+INFO - [♥] Initialization complete in 8ms
+WARN - [♥] Pattern 'G.FUNCS.evaluate_play()' on target 'game.lua' for pattern patch from MoreFluff\lovely\onesliptoolate.toml resulted in no matches
+INFO - [♥] Applied 13 patches to 'game.lua'
+WARN - [♥] Pattern 'badges.mod_set = nil' on target 'functions/UI_definitions.lua' for pattern patch from LuckyRabbit\lovely.toml resulted in no matches
+INFO - [♥] Applied 2 patches to 'functions/UI_definitions.lua'
+WARN - [♥] Pattern '-- TARGET: effects before deck final_scoring_step' on target 'functions/state_events.lua' for pattern patch from MoreFluff\lovely\clutch_tag.toml resulted in no matches
+WARN - [♥] Pattern 'if G.GAME.round_resets.ante >= G.GAME.win_ante and G.GAME.blind_on_deck == \'Boss\' then\n  game_won = true\n  G.GAME.won = true\nend' on target 'functions/state_events.lua' for pattern patch from MoreFluff\lovely\superboss.toml resulted in no matches
+INFO - [♥] Applied 8 patches to 'functions/state_events.lua'
+WARN - [♥] Pattern 'local card = Card(area.T.x + area.T.w/2, area.T.y, G.CARD_W, G.CARD_H, SMODS.set_create_card_front or front, center,' on target 'functions/common_events.lua' for pattern patch from LuckyRabbit\lovely.toml resulted in no matches
+WARN - [♥] Pattern 'local stay_flipped = G.GAME and G.GAME.blind and G.GAME.blind:stay_flipped(to, card, from)\nif G.GAME.modifiers.flipped_cards and to == G.hand then\n    if pseudorandom(pseudoseed(\'flipped_card\')) < 1/G.GAME.modifiers.flipped_cards then\n        stay_flipped = true\n    end\nend\nto:emplace(card, nil, stay_flipped)' on target 'functions/common_events.lua' for pattern patch from LuckyRabbit\lovely.toml resulted in no matches
+WARN - [♥] Pattern 'local seals = card:calculate_seal(context)' on target 'functions/common_events.lua' for pattern patch from LuckyRabbit\lovely.toml resulted in 1 matches, wanted 2
+INFO - [♥] Applied 10 patches to 'functions/common_events.lua'
+INFO - [♥] Applied 5 patches to 'functions/button_callbacks.lua'
+WARN - [♥] Pattern '    if context.discard and context.other_card == self then\n        if self.seal == \'Purple\' and #G.consumeables.cards + G.GAME.consumeable_buffer < G.consumeables.config.card_limit then\n            G.GAME.consumeable_buffer = G.GAME.consumeable_buffer + 1\n            G.E_MANAGER:add_event(Event({\n                trigger = \'before\',\n                delay = 0.0,\n                func = (function()\n                        local card = create_card(\'Tarot\',G.consumeables, nil, nil, nil, nil, nil, \'8ba\')\n                        card:add_to_deck()\n                        G.consumeables:emplace(card)\n                        G.GAME.consumeable_buffer = 0\n                    return true\n                end)}))\n            card_eval_status_text(self, \'extra\', nil, nil, nil, {message = localize(\'k_plus_tarot\'), colour = G.C.PURPLE})\n            return nil, true\n        end\n    end' on target 'card.lua' for pattern patch from MoreFluff\lovely\retrigger_seal_ctx.toml resulted in no matches
+INFO - [♥] Applied 6 patches to 'card.lua'
+INFO - [♥] Applied 1 patch to 'cardarea.lua'
+INFO - [♥] Applied 1 patch to 'blind.lua'

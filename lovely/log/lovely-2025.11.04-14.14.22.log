@@ -1,0 +1,225 @@
+INFO - [♥] Lovely 0.8.0
+INFO - [♥] Game directory is at "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Balatro"
+INFO - [♥] Writing logs to "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\log"
+INFO - [♥] Using mod directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods"
+INFO - [♥] Found .lovelyignore in 'CardSleeves', skipping it.
+INFO - [♥] Found .lovelyignore in 'Cryptid', skipping it.
+INFO - [♥] Found .lovelyignore in 'Cryptid-MoreMarioJokers', skipping it.
+INFO - [♥] Found .lovelyignore in 'Fortlatro', skipping it.
+INFO - [♥] Found .lovelyignore in 'Furlatro', skipping it.
+INFO - [♥] Found .lovelyignore in 'FusionJokers', skipping it.
+INFO - [♥] Found .lovelyignore in 'HandyBalatro', skipping it.
+INFO - [♥] Found .lovelyignore in 'Pokermon', skipping it.
+INFO - [♥] Found .lovelyignore in 'PokermonPlus', skipping it.
+INFO - [♥] Found .lovelyignore in 'Talisman', skipping it.
+WARN - [♥] Unknown key `patches.1.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\blinds-info.toml", ignoring it
+WARN - [♥] Unknown key `patches.2.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.4.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.6.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\Cartomancer\\lovely\\stackable-deck-steamodded.toml", ignoring it
+WARN - [♥] Unknown key `patches.0.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+WARN - [♥] Unknown key `patches.7.?.match_indent` found in patch file at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\smods-1.0.0-beta-1016c\\lovely\\scoring_calculation.toml", ignoring it
+INFO - [♥] Cleaning up dumps directory at "C:\\Users\\ggrre\\AppData\\Roaming\\Balatro\\Mods\\lovely\\dump"
+INFO - [♥] Initialization complete in 47ms
+INFO - [♥] Applied 1 patch to 'conf.lua'
+WARN - [♥] Pattern 'assert(load(nfs.read(Saturn.PATH .. \"/core/logic/hide_played.lua\")))()' on target 'main.lua' for pattern patch from Cartomancer\lovely\saturn-compat.toml resulted in no matches
+WARN - [♥] Pattern 'modded and {' on target 'main.lua' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded-0.9.8.toml resulted in no matches
+INFO - [♥] Applied 14 patches to 'main.lua'
+INFO - [♥] Applied 11 patches to 'engine/controller.lua'
+INFO - [♥] Applied 15 patches to 'back.lua'
+INFO - [♥] Applied 8 patches to 'tag.lua'
+INFO - [♥] Applied 1 patch to 'engine/node.lua'
+INFO - [♥] Applied 2 patches to 'engine/moveable.lua'
+INFO - [♥] Applied 2 patches to 'engine/sprite.lua'
+INFO - [♥] Applied 2 patches to 'engine/animatedsprite.lua'
+INFO - [♥] Applied 80 patches to 'functions/misc_functions.lua'
+INFO - [♥] Applied 57 patches to 'game.lua'
+INFO - [♥] Applied 1 patch to 'globals.lua'
+WARN - [♥] Pattern 'self.config.chosen = true' on target 'engine/ui.lua' for pattern patch from Cartomancer\lovely\vanilla-ui.toml resulted in no matches
+INFO - [♥] Applied 8 patches to 'engine/ui.lua'
+INFO - [♥] Applied 131 patches to 'functions/UI_definitions.lua'
+INFO - [♥] Applied 55 patches to 'functions/state_events.lua'
+INFO - [♥] Applied 129 patches to 'functions/common_events.lua'
+INFO - [♥] Applied 59 patches to 'functions/button_callbacks.lua'
+WARN - [♥] Regex 'localize\\(\'k_upgrade_ex\'\\)\\}\\); return true\n[ \\t]*end\\}\\)\\)\n[ \\t]*end\n(?<indent>[ \\t]*)return' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*G\\.C\\.MULT\\}\\)\n[ \\t]*return true\n[ \\t]*end\\)\\}\\)\\)\n(?<indent>[ \\t]*)end' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex '[ \\t]*func = function\\(\\) card_eval_status_text\\(self, \'extra\', nil, nil, nil, \\{message = localize\\{type = \'variable\', key = \'a_xmult\', vars = \\{self\\.ability\\.caino_xmult\\}\\}\\}\\); return true\n(?<indent>[ \\t]*)end\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+WARN - [♥] Regex 'glass_cards\\}\\}\\}\\)\n[ \\t]*return true\n[ \\t]*end\n(?<indent>[ \\t]*)\\}\\)\\)' on target 'card.lua' for regex patch from smods-1.0.0-beta-1016c\lovely\joker_retriggers.toml resulted in no matches
+INFO - [♥] Applied 222 patches to 'card.lua'
+INFO - [♥] Applied 28 patches to 'cardarea.lua'
+INFO - [♥] Applied 40 patches to 'blind.lua'
+INFO - [♥] Applied 10 patches to 'card_character.lua'
+INFO - [♥] Applied 15 patches to 'engine/text.lua'
+WARN - [♥] Pattern 'card_limit = #SUITS[suit_map[j]],' on target '=[SMODS _ "src/overrides.lua"]' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+WARN - [♥] Pattern 'card_limit = #SUITS[visible_suit[j]],' on target '=[SMODS _ "src/overrides.lua"]' for pattern patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+WARN - [♥] Regex '\t\t\tfor i = 1\\, \\#SUITS\\[suit_map\\[j\\]\\] do\n\t\t\t\tif SUITS\\[suit_map\\[j\\]\\]\\[i\\] then\n\t\t\t\t\tlocal greyed\\, _scale = nil\\, 0\\.7\n\t\t\t\t\tif unplayed_only and not \\(\\(SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.area and SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.area == G\\.deck\\) or SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\.ability\\.wheel_flipped\\) then\n\t\t\t\t\t\tgreyed = true\n\t\t\t\t\tend\n\t\t\t\t\tlocal copy = copy_card\\(SUITS\\[suit_map\\[j\\]\\]\\[i\\]\\, nil\\, _scale[^\\)\\n]*\\)\n\t\t\t\t\tcopy\\.greyed = greyed\n\t\t\t\t\tcopy\\.T\\.x = view_deck\\.T\\.x \\+ view_deck\\.T\\.w \\/ 2\n\t\t\t\t\tcopy\\.T\\.y = view_deck\\.T\\.y\n\n\t\t\t\t\tcopy:hard_set_T\\(\\)\n\t\t\t\t\tview_deck:emplace\\(copy\\)\n\t\t\t\tend\n\t\t\tend' on target '=[SMODS _ "src/overrides.lua"]' for regex patch from Cartomancer\lovely\stackable-deck-steamodded.toml resulted in no matches
+INFO - [♥] Applied 5 patches to '=[SMODS _ "src/overrides.lua"]'
+INFO - [G] Failed to connect to the debug server 
+INFO - [G] 2025-11-04 14:14:29 :: DEBUG :: DebugConsole :: Steamodded Debug Socket started ! 
+INFO - [G] 2025-11-04 14:14:29 :: INFO  :: SMODS :: Steamodded v1.0.0~BETA-1016c 
+INFO - [G] [Blueprint] Starting to load config 
+INFO - [G] [Blueprint] Creating default settings 
+INFO - [G] [Blueprint] Saving blueprint config... 
+INFO - [♥] Applied 9 patches to 'engine/sound_manager.lua'
+INFO - [♥] Applied 1 patch to 'engine/save_manager.lua'
+INFO - [G] Loaded all Blueprint mod shaders successfully 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Processing Mod file (Legacy header): Bee.lua 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Saving Mod Info: Beelatro 
+INFO - [G] 2025-11-04 14:14:31 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:31 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Processing Mod file (Legacy header): mod.lua 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Saving Mod Info: cartomancer 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Processing Mod file (Legacy header): main.lua 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Saving Mod Info: mod_custom_collabs_deck 
+INFO - [G] 2025-11-04 14:14:31 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:31 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:31 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:31 :: TRACE :: Loader :: Processing Mod file (Legacy header): main.lua 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Saving Mod Info: Fortlatro 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Processing Mod file (Legacy header): steamodded.lua 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: Loader :: Duplicate Mod ID: Handy 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: Loader :: Valid JSON file found 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Processing Mod file (Legacy header): steamodded_metadata.lua 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Saving Mod Info: Talisman 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod FusionJokers was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod CardSleeves was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Fortlatro was unable to load: Missing Dependencies: 1: Talisman>=2.6
+
+ 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Furlatro was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Pokermon was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod CryptidMoreMarioJokers was unable to load: Missing Dependencies: 1: Talisman
+2: Cryptid
+
+ 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Handy was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Talisman was unable to load:  
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_AUdiamonds! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_AUspades! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_AUclubs! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_VSdiamonds! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_VSspades! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_VShearts! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_DTDspades! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_DTDclubs! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_DTDhearts! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_TWclubs! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_TWdiamonds! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_TWhearts! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_CYPhearts! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_CYPclubs! 
+INFO - [G] 2025-11-04 14:14:32 :: WARN  :: DeckSkin :: Old DeckSkin formatting detected on DeckSkin mod__collab_CYPdiamonds! 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod SonfivesPokermonPlus was unable to load: Missing Dependencies: 1: Pokermon (>=3.2.0-911a)
+
+ 
+INFO - [G] 2025-11-04 14:14:32 :: TRACE :: Loader :: Mod Cryptid was unable to load: Missing Dependencies: 1: Talisman (>=2.6)
+
+ 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: TIMER :: [0000] Injected Fonts in 0.001 ms 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: TIMER :: [0000] Injected DynaTextEffects in 0.006 ms 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: TIMER :: [0000] Injected Language in 0.002 ms 
+INFO - [G] 2025-11-04 14:14:32 :: INFO  :: TIMER :: [0000] Injected [INTERNAL] in 3.466 ms 
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: TIMER :: [0055] Injected Atlas in 844.053 ms 
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: TIMER :: [0003] Injected Sound in 3.927 ms 
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: TIMER :: [0008] Injected Stake in 0.186 ms 
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: TIMER :: [0004] Injected Rarity in 0.030 ms 
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: TIMER :: [0008] Injected ObjectType in 0.360 ms 
+INFO - [G] line not found
+INFO - [G] file not found: main.lua: No such file or directory
+INFO - [G] file not found: main.lua: No such file or directory
+INFO - [G] file not found: main.lua: No such file or directory
+INFO - [G] 2025-11-04 14:14:33 :: ERROR :: StackTrace :: Oops! The game crashed
+[SMODS _ "src/utils.lua"]:228: Attempted to insert object "c_bee_bug" into an empty pool.
+Stack Traceback
+===============
+(1) Lua local 'handler' at file 'main.lua:612'
+	Local variables:
+	 msg = string: "[SMODS _ \"src/utils.lua\"]:228: Attempted to insert object \"c_bee_bug\" into an empty pool."
+	 (*temporary) = Lua function '?' (defined at line 31 of chunk [SMODS _ "src/logging.lua"])
+	 (*temporary) = string: "Oops! The game crashed\
+"
+(2) LÖVE function at file 'boot.lua:352' (best guess)
+	Local variables:
+	 errhand = Lua function '?' (defined at line 598 of chunk main.lua)
+	 handler = Lua function '?' (defined at line 598 of chunk main.lua)
+(3) global C function 'assert'
+(4) Lua field 'insert_pool' at Steamodded file 'src/utils.lua:228' 
+	Local variables:
+	 pool = nil
+	 center = table: 0x0da49f08  {can_use:function: 0x0d58ca78, loc_vars:function: 0x0db31ad0, _saved_d_u:true, original_key:bug, mod:table: 0x0df4c208, _u:true, cost:3, use:function: 0x0da8ec28 (more...)}
+	 replace = nil
+(5) Lua field 'inject' at Steamodded file 'src/game_object.lua:1114' 
+	Local variables:
+	 self = table: 0x0da49f08  {can_use:function: 0x0d58ca78, loc_vars:function: 0x0db31ad0, _saved_d_u:true, original_key:bug, mod:table: 0x0df4c208, _u:true, cost:3, use:function: 0x0da8ec28 (more...)}
+(6) Lua method 'inject' at Steamodded file 'src/game_object.lua:1242' 
+	Local variables:
+	 self = table: 0x0da49f08  {can_use:function: 0x0d58ca78, loc_vars:function: 0x0db31ad0, _saved_d_u:true, original_key:bug, mod:table: 0x0df4c208, _u:true, cost:3, use:function: 0x0da8ec28 (more...)}
+(7) Lua method 'inject_class' at Steamodded file 'src/game_object.lua:183' 
+	Local variables:
+	 self = table: 0x0decd5b8  {get_obj:function: 0x0decc9d0, set:Center, subclasses:table: 0x0decd5e0, create_fake_card:function: 0x0decd578, __call:function: 0x0dec4868, delete:function: 0x0decd558 (more...)}
+	 inject_time = number: 2.84e-05
+	 start_time = number: 10.1953
+	 end_time = number: 10.1953
+	 o = table: 0x0da49f08  {can_use:function: 0x0d58ca78, loc_vars:function: 0x0db31ad0, _saved_d_u:true, original_key:bug, mod:table: 0x0df4c208, _u:true, cost:3, use:function: 0x0da8ec28 (more...)}
+	 (for generator) = C function: builtin#6
+	 (for state) = table: 0x0decd4f0  {1:v_observatory, 2:b_zodiac, 3:b_painted, 4:b_anaglyph, 5:b_plasma, 6:b_erratic, 7:p_arcana_normal_1, 8:p_arcana_normal_2, 9:p_arcana_normal_3 (more...)}
+	 (for control) = number: 58
+	 i = number: 58
+	 key = string: "c_bee_bug"
+(8) Lua field 'injectObjects' at Steamodded file 'src/game_object.lua:257' 
+	Local variables:
+	 class = table: 0x0decd5b8  {get_obj:function: 0x0decc9d0, set:Center, subclasses:table: 0x0decd5e0, create_fake_card:function: 0x0decd578, __call:function: 0x0dec4868, delete:function: 0x0decd558 (more...)}
+(9) Lua field 'injectObjects' at Steamodded file 'src/game_object.lua:259' 
+	Local variables:
+	 class = table: 0x0dec4078  {check_duplicate_register:function: 0x0dec48c8, check_duplicate_key:function: 0x0dec48e8, subclasses:table: 0x0dec4758, obj_list:function: 0x0dec47c0 (more...)}
+	 (for generator) = C function: builtin#6
+	 (for state) = table: 0x0dec4758  {1:table: 0x0dec5058, 2:table: 0x0dec5698, 3:table: 0x0dec5a90, 4:table: 0x0dec5df8, 5:table: 0x0dec62b8, 6:table: 0x0dec6e30, 7:table: 0x0dec78c0 (more...)}
+	 (for control) = number: 10
+	 _ = number: 10
+	 subclass = table: 0x0decd5b8  {get_obj:function: 0x0decc9d0, set:Center, subclasses:table: 0x0decd5e0, create_fake_card:function: 0x0decd578, __call:function: 0x0dec4868, delete:function: 0x0decd558 (more...)}
+(10) Lua field 'injectItems' at Steamodded file 'src/loader.lua:608' 
+(11) Lua global 'initSteamodded' at Steamodded file 'src/loader.lua:661' 
+(12) Lua method 'start_up' at file 'game.lua:212'
+	Local variables:
+	 self = table: 0x0d6848f0  {SPEEDFACTOR:1, F_GUIDE:false, keybind_mapping:table: 0x0d6237d8, F_CRASH_REPORTS:false, PITCH_MOD:1, shared_undiscovered_joker:table: 0x0de50a90 (more...)}
+	 settings = string: "return {[\"version\"]=\"1.0.1o-FULL\",[\"reduced_motion\"]=true,[\"paused\"]=false,[\"QUEUED_CHANGE\"]={},[\"COMP\"]={[\"prev_name\"]=\"\",[\"name\"]=\"\",[\"score\"]=617500,},[\"colourblind_option\"]=true,[\"play_button_pos\"]=2,[\"CUSTOM_DECK\"]={[\"Collabs\"]={[\"Spades\"]=\"collab_SK\",[\"fur_stars\"]=\"default_fur_stars\",[\"Hearts\"]=\"collab_AU\",[\"Diamonds\"]=\"collab_R\",[\"Clubs\"]=\"collab_STS\",},},[\"colour_palettes\"]={[\"Spades\"]=\"hc\",[\"fur_stars\"]=\"lc\",[\"Hearts\"]=\"hc\",[\"Diamonds\"]=\"hc\",[\"Clubs\"]=\"hc\",},[\"crashreports\"]=false,[\"tutorial_progress\"]={[\"hold_parts\"]={[\"first_hand_3\"]=true,[\"small_blind\"]=true,[\"first_hand_4\"]=true,[\"shop_1\"]=true,[\"first_hand_2\"]=true,[\"first_hand\"]=true,},[\"section\"]=\"big_blind\",[\"completed_parts\"]={[\"first_hand_3\"]=true,[\"small_blind\"]=true,[\"big_blind\"]=true,[\"first_hand_4\"]=true,[\"shop_1\"]=true,[\"first_hand_section\"]=true,[\"first_hand_2\"]=true,[\"first_hand\"]=true,},},[\"language\"]=\"es_ES\",[\"tutorial_complete\"]=true,[\"WINDOW\"]={[\"vsync\"]=1,[\"display_names\"]={[1]=\"1\",},[\"screenmode\"]=\"Windowed\",[\"DISPLAYS\"]={[1]={[\"screen_resolutions\"]={[\"strings\"]={[1]=\"-\",},[\"values\"]={[1]={[\"w\"]=1280,[\"h\"]=720,},},},[\"screen_res\"]={[\"w\"]=1536,[\"h\"]=864,},[\"DPI_scale\"]=1,[\"MONITOR_DIMS\"]={[\"height\"]=2160,[\"width\"]=3840,},},},[\"selected_display\"]=1,},[\"run_stake_stickers\"]=false,[\"GAMESPEED\"]=4,[\"SOUND\"]={[\"volume\"]=0,[\"music_volume\"]=55.165191740413,[\"game_sounds_volume\"]=80.787610619469,},[\"music_control\"]={[\"current_track\"]=\"\",[\"desired_track\"]=\"\",[\"lerp\"]=1,},[\"ACHIEVEMENTS_EARNED\"]={[\"card_discarder\"]=true,[\"ante_upper\"]=true,[\"retrograde\"]=true,[\"legendary\"]=true,[\"ach_fur_welcometothefandom\"]=true,[\"_10k\"]=true,[\"heads_up\"]=true,[\"cartomancy\"]=true,[\"ante_up\"]=true,[\"card_player\"]=true,},[\"screenshake\"]=50.4720416468,[\"current_setup\"]=\"New Run\",[\"profile\"]=1,[\"ambient_control\"]={[\"ambientFire1\"]={[\"per\"]=1.1,[\"vol\"]=0,},[\"ambientOrgan1\"]={[\"per\"]=0.7,[\"vol\"]=5.5392099801408e-22,},[\"ambientFire2\"]={[\"per\"]=1.05,[\"vol\"]=0,},[\"ambientFire3\"]={[\"per\"]=1,[\"vol\"]=1.6626493544942e-21,},},[\"DEMO\"]={[\"win_CTA_shown\"]=true,[\"quit_CTA_shown\"]=true,[\"timed_CTA_shown\"]=true,[\"total_uptime\"]=220.56066542654,},[\"GRAPHICS\"]={[\"texture_scaling\"]=2,[\"crt\"]=70,[\"shadows\"]=\"On\",[\"bloom\"]=1,},}"
+	 settings_ver = nil
+	 new_colour_proto = table: 0x0d64eaf8  {Spades:table: 0x0d770228, Hearts:table: 0x0d64ec10, Diamonds:table: 0x0d770190, Clubs:table: 0x0d74f888}
+	 sound_files = table: 0x0d8a6ae8  {1:ambientFire1.ogg, 2:ambientFire2.ogg, 3:ambientFire3.ogg, 4:ambientOrgan1.ogg, 5:button.ogg, 6:cancel.ogg, 7:card1.ogg, 8:card3.ogg, 9:cardFan2.ogg (more...)}
+	 shader_files = table: 0x0da925d0  {1:CRT.fs, 2:background.fs, 3:booster.fs, 4:debuff.fs, 5:dissolve.fs, 6:flame.fs, 7:flash.fs, 8:foil.fs, 9:gold_seal.fs, 10:holo.fs, 11:hologram.fs (more...)}
+(13) Lua field 'load' at file 'main.lua:964'
+(14) Lua function '?' at file 'main.lua:911' (best guess)
+(15) global C function 'xpcall'
+(16) LÖVE function at file 'boot.lua:368' (best guess)
+	Local variables:
+	 result = boolean: true
+	 main = nil
+(17) global C function 'xpcall'
+(18) LÖVE function at file 'boot.lua:377' (best guess)
+	Local variables:
+	 func = Lua function '(LÖVE Function)' (defined at line 355 of chunk [love "boot.lua"])
+	 inerror = boolean: true
+	 deferErrhand = Lua function '(LÖVE Function)' (defined at line 348 of chunk [love "boot.lua"])
+	 earlyinit = Lua function '(LÖVE Function)' (defined at line 355 of chunk [love "boot.lua"])
+ 
+INFO - [G] file not found: main.lua: No such file or directory
+INFO - [G] 2025-11-04 14:14:33 :: INFO  :: StackTrace :: Additional Context:
+Balatro Version: 1.0.1o-FULL
+Modded Version: 1.0.0~BETA-1016c-STEAMODDED
+LÖVE Version: 11.5.0
+Lovely Version: 0.8.0
+Platform: Windows
+Steamodded Mods:
+    1: SDM_0's Stuff by SDM_0 [ID: sdm0sstuff, Version: 1.7.3a, Uses Lovely]
+    2: Cartomancer by stupxd aka stupid [ID: cartomancer, Priority: 69, Version: 4.16-smods-fix, Uses Lovely]
+    3: Beelatro by InspectorB and MarioFan597 [ID: Beelatro, Version: 0.9.2]
+    4: DebugPlus by WilsontheWolf [ID: DebugPlus, Version: 1.5.1, Uses Lovely]
+    5: Collabs reimagined by Auto Watto and RS_Mind [ID: mod_custom_collabs_deck, Version: 1.0.1]
+    6: SystemClock by Breezebuilder [ID: SystemClock, Priority: 100000, Version: 1.7.1, Uses Lovely]
+    7: Blueprint by stupxd aka stupid, Jonathan [ID: blueprint, Priority: 69, Version: 3.3, Uses Lovely]
+Lovely Mods: 
